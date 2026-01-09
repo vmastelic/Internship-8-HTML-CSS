@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="assets/html_logo.png">
+    <link rel="stylesheet" href="/style.css">
+    <title>HTML+CSS</title>
+</head>
+<body>
+    <header>
+        <h1 class="HTML-only">HTML Only</h1>
+        <details open>
+            <summary>Navigation</summary>
+            <ul>
+                <li><a href="#">What is this?</a></li>
+                <li><a href="#">How does this work?</a></li>
+                <li><a href="#">But why?</a></li>
+                <li><a href="#">Frameset Version</a><br></li>
+            </ul>
+        </details>
+
+    </header>
+    <hr>
+    <main>
+        <section class="section1">
+            <h1>What is this?</h1>
+            <p>This page was inspired by a <a href="https://x.com/whitep4nth3r/status/1510568114966171649">tweet from Salma</a>. Pretty HTML only pages are difficult to make well, and accessible. But here we are. I'm trying my best.</p>
+        </section>
+        <hr>
+        <section class="section2">
+            <h1>How does this work?</h1>
+            <p>The key to a lot of this is leveraging using tables with a <span class = "different-font">role="presentation"</span> attribute to make decorated sections without css. If you view source on the page, you'll see that there are a LOT of tables. The table tag typically is used to display tabular data and should NOT be used as a layout method. However, since I am not allowed to use CSS, I am pretty much exclusively relying on tables for this purpose. The presentation role tells the browser to not expose the table and its tabluar children in the accessibility tree. This will make it easier to navigate for assistive technology.</p>
+            <p>I'm also leveraging some deprecated HTML elements from HTML 3.2 that you should never use. In order to be "compliant", I've added the HTML 3.2 doctype at the top of the page: <br>
+                <span class="different-font">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN"&gt;</span> This helps give a hint to the browser that we are going to use some older stuff.</p>
+            <p>HOWEVER, I'm also using some newer things such as <span class = "different-font">details/summary, section, main, header, and footer</span>. So I'm just making a mess of my doctype and what I should be actually using!</p>
+        </section>
+        <hr>
+        <section class="section3">
+            <h1>But why?</h1>
+            <img src="https://c.tenor.com/KjJTBQ9lftsAAAAd/why-huh.gif" alt="gif">
+            <p>I make terrible things. This was an exciting <a href="https://xkcd.com/356/">nerd snipe</a> on a sunday, And I took up the challenge!</p>
+        </section>
+        <hr>
+    </main>
+
+    <footer>
+        <p>(One marquee for good measure...)</p>
+    </footer>
+
+</body>
+</html>
